@@ -71,6 +71,7 @@ CUDA_VISIBLE_DEVICES=${gpu_id} python3 -u src/run.py \
     --Is_LMFSoftmax ${Is_LMFSoftmax} \
     --mr_fusion_type ${mr_fusion_type} \
     --final_fusion_type ${final_fusion_type} \
+    --use_pre_fusion \
     --use_proxy \
     --w_name \
     --w_char  > logs/${file_name}.log
